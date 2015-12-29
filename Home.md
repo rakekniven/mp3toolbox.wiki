@@ -6,7 +6,7 @@ Just tell MP3Toolbox the location of your music and hit the "go" button.
 
 As an example you can see my website. See http://www.rakekniven.de/content/mp3-liste-alle-songs-von-bands-mit-a
 
-## [![](http://upload.wikimedia.org/wikipedia/commons/2/26/Nuvola_apps_download_manager.png)](http://code.google.com/p/mp3toolbox/downloads/list) 2012-07-22: Release 1.1.22 is ready to [download](http://code.google.com/p/mp3toolbox/downloads/list) ! ##
+## [![](http://upload.wikimedia.org/wikipedia/commons/2/26/Nuvola_apps_download_manager.png)](http://code.google.com/p/mp3toolbox/downloads/list) 2015-12-26: Release 1.1.23 is ready to [download](http://code.google.com/p/mp3toolbox/downloads/list) ! ##
 
 ## ![http://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/NewStar.svg/200px-NewStar.svg.png](http://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/NewStar.svg/200px-NewStar.svg.png) Now with function to import your Apple iTunes media library ##
 
@@ -24,7 +24,7 @@ See [List of variables](ListOfVariables.md)
 
 Project is developed with **Delphi**.
 
-Latest releases are done with Delphi 2010.
+Latest releases are done with Delphi XE5.
 
 Originally I started coding 2001 and last work was done in 2002.
 Here we are again :-)
