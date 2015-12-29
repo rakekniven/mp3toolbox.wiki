@@ -1,4 +1,4 @@
 Welcome to the mp3toolbox wiki!
 
-Build instructions
+[Build Instructions](https://github.com/rakekniven/mp3toolbox/wiki/Build-Instructions)
 
