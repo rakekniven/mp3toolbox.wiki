@@ -18,7 +18,7 @@ As an example you can see my website. See http://www.rakekniven.de/content/mp3-l
 ### Templates ###
 You can use variables in a file. It doesn't matter if it is a html, php or another file as long as it is a text file.
 
-See [List of variables](ListOfVariables.md)
+See [List of variables](https://github.com/rakekniven/mp3toolbox/wiki/List-of-variables-%28template%29)
 
 # History #
 
