@@ -1,3 +1,5 @@
+## Version 1.1.24 2016-01-07 ##
+## Version 1.1.23 2015-12-26 ##
 ## Version 1.1.22 2012-07-22 ##
   * Fix loading of iTunes xml export and included DTD information
   * Added statusbar to provide better log messages
