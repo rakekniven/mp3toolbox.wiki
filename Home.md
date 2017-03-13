@@ -31,6 +31,6 @@ Here we are again :-)
 
 Programming language is Pascal.
 
-Until version 1.1.14 I used IDE Kylix 3. I know that Kylix is dead. That is switched back to Windows again.
+Until version 1.1.14 I used IDE Kylix 3. I know that Kylix is dead. That is why I switched back to Windows again.
 
 
