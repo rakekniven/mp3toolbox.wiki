@@ -8,5 +8,5 @@ Follow these steps:
   1. Create setup file.
   1. commit setup.iss file
   1. Create tag
-  1. Upload setup to google and highlight it as featured
+  1. Upload setup to GitHub and highlight it as featured
   1. Update main project page
